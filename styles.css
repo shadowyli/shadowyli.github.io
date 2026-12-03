@@ -1869,6 +1869,22 @@ body.case-page.is-leaving {
   }
 }
 
+@media (min-width: 1920px) {
+  .case-tabs {
+    max-width: min(clamp(720px, 35vw, 1120px), calc(100vw - 48px));
+    bottom: calc(clamp(20px, 1.1vw, 36px) + env(safe-area-inset-bottom, 0px));
+    padding: clamp(5px, 0.234375vw, 8px);
+  }
+
+  .case-tabs-track { gap: clamp(3px, 0.15625vw, 6px); }
+
+  .case-tab {
+    min-height: clamp(42px, 1.875vw, 64px);
+    padding-inline: clamp(14px, 0.625vw, 22px);
+    font-size: clamp(14px, 0.625vw, 22px);
+  }
+}
+
 @media (max-width: 560px) {
   .case-tab { padding: 0 9px; font-size: 11.5px; }
 }

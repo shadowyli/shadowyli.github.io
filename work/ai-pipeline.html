@@ -16,7 +16,7 @@
     <script src="../assets/case-header.js?v=20261125-2"></script>
   <link rel="preload" href="../assets/fonts/ArchivoLatin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="../assets/fonts/SpaceGroteskLatin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../styles.css?v=20261124-3">
+  <link rel="stylesheet" href="../styles.css?v=20261203-1">
   <link rel="stylesheet" href="../assets/ai-capabilities.css?v=20261121-3">
   <link rel="stylesheet" href="../assets/case-flow.css?v=20261117-2">
   <script src="../assets/ai-capabilities.js?v=20261125-1" defer></script>
@@ -24,8 +24,9 @@
   <style>
     /* 数据条：复用蛋仔案例页的数据样式 */
     .capability-metrics {
-      margin: clamp(20px, 2.6vw, 32px) var(--gutter) 0;
-      padding: clamp(18px, 2vw, 24px) 0;
+      width: min(100%, calc(var(--content-width) + var(--gutter) * 2));
+      margin: clamp(20px, 2.6vw, 32px) auto 0;
+      padding: clamp(18px, 2vw, 24px) var(--gutter);
     }
     .capability-metrics .case-metrics-grid {
       display: grid;
