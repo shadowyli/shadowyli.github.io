@@ -1192,6 +1192,52 @@
       line-height: 1.8;
     }
 
+    /* 直播包装标杆：美年达之后的独立画廊，电脑端一行五张 */
+    .case-benchmarks {
+      margin-top: clamp(48px, 6vw, 88px);
+      padding-top: clamp(24px, 3vw, 44px);
+      border-top: 1px solid var(--line);
+    }
+    .case-benchmark-group + .case-benchmark-group {
+      margin-top: clamp(28px, 3.4vw, 44px);
+    }
+    .case-benchmark-heading {
+      margin: 0 0 clamp(12px, 1.4vw, 18px);
+    }
+    .case-benchmark-title {
+      margin: 0;
+      color: var(--text);
+      font-family: "Space Grotesk", "Archivo", var(--font-cjk);
+      font-size: clamp(20px, 2vw, 28px);
+      font-weight: 700;
+      line-height: 1.35;
+      letter-spacing: -0.01em;
+    }
+    .case-benchmark-grid {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 6px;
+    }
+    .case-gallery .case-benchmark-grid > .case-frame,
+    .case-body .case-benchmark-grid > .case-frame { margin: 0 !important; }
+    .case-benchmark-grid .case-frame img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+      background: var(--surface);
+    }
+    @media (max-width: 960px) {
+      .case-benchmark-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    }
+    @media (max-width: 720px) {
+      .case-benchmarks { margin-top: clamp(40px, 8vw, 56px); padding-top: 24px; }
+      .case-benchmark-heading { margin-bottom: 10px; }
+      .case-benchmark-title { font-size: 19px; }
+      .case-benchmark-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px; }
+    }
+
 
   </style>
   <link rel="stylesheet" href="../assets/case-flow.css?v=20261118-1">
@@ -1564,6 +1610,124 @@
         </div>
       </section>
 
+      <section class="case-section case-benchmarks" id="case-gallery-benchmarks" aria-label="直播包装标杆">
+
+        <div class="case-benchmark-group" role="group" aria-labelledby="case-benchmark-chongchong">
+          <div class="case-benchmark-heading">
+            <h3 class="case-benchmark-title" id="case-benchmark-chongchong"><span data-i18n-key="benchChongTitle">蛋仔冲冲冲-包装标杆</span></h3>
+          </div>
+          <div class="case-benchmark-grid" data-benchmark-grid>
+            <figure class="case-frame case-frame--image">
+              <img src="../assets/danzai-bench/chongchong-01-1280.webp" srcset="../assets/danzai-bench/chongchong-01-640.webp 640w, ../assets/danzai-bench/chongchong-01-1280.webp 1280w, ../assets/danzai-bench/chongchong-01-1920.webp 1920w" sizes="(max-width: 720px) calc(50vw - 12px), (max-width: 960px) calc(33vw - 16px), calc(20vw - 20px)" alt="蛋仔冲冲冲直播包装：美年达权益露出，舞台现场下方的品牌权益条与 Slogan" width="1280" height="720" loading="lazy" decoding="async">
+            </figure>
+            <figure class="case-frame case-frame--image">
+              <img src="../assets/danzai-bench/chongchong-02-1280.webp" srcset="../assets/danzai-bench/chongchong-02-640.webp 640w, ../assets/danzai-bench/chongchong-02-1280.webp 1280w, ../assets/danzai-bench/chongchong-02-1920.webp 1920w" sizes="(max-width: 720px) calc(50vw - 12px), (max-width: 960px) calc(33vw - 16px), calc(20vw - 20px)" alt="蛋仔冲冲冲直播包装：参加水友赛规则说明页，展示报名条件与参与方式" width="1280" height="720" loading="lazy" decoding="async">
+            </figure>
+            <figure class="case-frame case-frame--image">
+              <img src="../assets/danzai-bench/chongchong-03-1280.webp" srcset="../assets/danzai-bench/chongchong-03-640.webp 640w, ../assets/danzai-bench/chongchong-03-1280.webp 1280w, ../assets/danzai-bench/chongchong-03-1920.webp 1920w" sizes="(max-width: 720px) calc(50vw - 12px), (max-width: 960px) calc(33vw - 16px), calc(20vw - 20px)" alt="蛋仔冲冲冲直播包装：巨大化互动包装，舞台大屏角色与下方观众互动权益条" width="1280" height="720" loading="lazy" decoding="async">
+            </figure>
+            <figure class="case-frame case-frame--image">
+              <img src="../assets/danzai-bench/chongchong-04-1280.webp" srcset="../assets/danzai-bench/chongchong-04-640.webp 640w, ../assets/danzai-bench/chongchong-04-1280.webp 1280w, ../assets/danzai-bench/chongchong-04-1920.webp 1920w" sizes="(max-width: 720px) calc(50vw - 12px), (max-width: 960px) calc(33vw - 16px), calc(20vw - 20px)" alt="蛋仔冲冲冲直播包装：大小窗布局，游戏主画面搭配小窗与蛋仔角色" width="1280" height="720" loading="lazy" decoding="async">
+            </figure>
+            <figure class="case-frame case-frame--image">
+              <img src="../assets/danzai-bench/chongchong-05-1280.webp" srcset="../assets/danzai-bench/chongchong-05-640.webp 640w, ../assets/danzai-bench/chongchong-05-1280.webp 1280w, ../assets/danzai-bench/chongchong-05-1920.webp 1920w" sizes="(max-width: 720px) calc(50vw - 12px), (max-width: 960px) calc(33vw - 16px), calc(20vw - 20px)" alt="蛋仔冲冲冲直播包装：游戏内包装，第一轮第一关界面与赛事标识" width="1280" height="720" loading="lazy" decoding="async">
+            </figure>
+            <figure class="case-frame case-frame--image">
+              <img src="../assets/danzai-bench/chongchong-06-1280.webp" srcset="../assets/danzai-bench/chongchong-06-640.webp 640w, ../assets/danzai-bench/chongchong-06-1280.webp 1280w, ../assets/danzai-bench/chongchong-06-1920.webp 1920w" sizes="(max-width: 720px) calc(50vw - 12px), (max-width: 960px) calc(33vw - 16px), calc(20vw - 20px)" alt="蛋仔冲冲冲直播包装：周冠军荣誉板，Kapilk 周冠军与奖杯视觉" width="1280" height="720" loading="lazy" decoding="async">
+            </figure>
+            <figure class="case-frame case-frame--image">
+              <img src="../assets/danzai-bench/chongchong-07-1280.webp" srcset="../assets/danzai-bench/chongchong-07-640.webp 640w, ../assets/danzai-bench/chongchong-07-1280.webp 1280w, ../assets/danzai-bench/chongchong-07-1920.webp 1920w" sizes="(max-width: 720px) calc(50vw - 12px), (max-width: 960px) calc(33vw - 16px), calc(20vw - 20px)" alt="蛋仔冲冲冲直播包装：巅峰对决冠军板，何小棋冠军与角色形象" width="1280" height="720" loading="lazy" decoding="async">
+            </figure>
+            <figure class="case-frame case-frame--image">
+              <img src="../assets/danzai-bench/chongchong-08-1280.webp" srcset="../assets/danzai-bench/chongchong-08-640.webp 640w, ../assets/danzai-bench/chongchong-08-1280.webp 1280w, ../assets/danzai-bench/chongchong-08-1920.webp 1920w" sizes="(max-width: 720px) calc(50vw - 12px), (max-width: 960px) calc(33vw - 16px), calc(20vw - 20px)" alt="蛋仔冲冲冲直播包装：赛事奖励页，冠亚季军及各名次奖励展示" width="1280" height="720" loading="lazy" decoding="async">
+            </figure>
+            <figure class="case-frame case-frame--image">
+              <img src="../assets/danzai-bench/chongchong-09-1280.webp" srcset="../assets/danzai-bench/chongchong-09-640.webp 640w, ../assets/danzai-bench/chongchong-09-1280.webp 1280w, ../assets/danzai-bench/chongchong-09-1920.webp 1920w" sizes="(max-width: 720px) calc(50vw - 12px), (max-width: 960px) calc(33vw - 16px), calc(20vw - 20px)" alt="蛋仔冲冲冲直播包装：横版兑换码页，兑换码、有效期与奖励说明" width="1280" height="720" loading="lazy" decoding="async">
+            </figure>
+            <figure class="case-frame case-frame--image">
+              <img src="../assets/danzai-bench/chongchong-10-1280.webp" srcset="../assets/danzai-bench/chongchong-10-640.webp 640w, ../assets/danzai-bench/chongchong-10-1280.webp 1280w, ../assets/danzai-bench/chongchong-10-1920.webp 1920w" sizes="(max-width: 720px) calc(50vw - 12px), (max-width: 960px) calc(33vw - 16px), calc(20vw - 20px)" alt="蛋仔冲冲冲直播包装：权益条合集，官方合作媒体、赛事及品牌福利条" width="1280" height="720" loading="lazy" decoding="async">
+            </figure>
+          </div>
+        </div>
+
+        <div class="case-benchmark-group" role="group" aria-labelledby="case-benchmark-jinghun">
+          <div class="case-benchmark-heading">
+            <h3 class="case-benchmark-title" id="case-benchmark-jinghun"><span data-i18n-key="benchJingTitle">蛋仔惊魂杯-包装标杆</span></h3>
+          </div>
+          <div class="case-benchmark-grid" data-benchmark-grid>
+            <figure class="case-frame case-frame--image">
+              <img src="../assets/danzai-bench/jinghun-01-1280.webp" srcset="../assets/danzai-bench/jinghun-01-640.webp 640w, ../assets/danzai-bench/jinghun-01-1280.webp 1280w, ../assets/danzai-bench/jinghun-01-1920.webp 1920w" sizes="(max-width: 720px) calc(50vw - 12px), (max-width: 960px) calc(33vw - 16px), calc(20vw - 20px)" alt="蛋仔惊魂杯直播包装：全屏倒计时，幽灵主题场景与即将开始提示" width="1280" height="720" loading="lazy" decoding="async">
+            </figure>
+            <figure class="case-frame case-frame--image">
+              <img src="../assets/danzai-bench/jinghun-02-1280.webp" srcset="../assets/danzai-bench/jinghun-02-640.webp 640w, ../assets/danzai-bench/jinghun-02-1280.webp 1280w, ../assets/danzai-bench/jinghun-02-1920.webp 1920w" sizes="(max-width: 720px) calc(50vw - 12px), (max-width: 960px) calc(33vw - 16px), calc(20vw - 20px)" alt="蛋仔惊魂杯直播包装：倒计时与 VCR 画面，关卡进度与舞台提示" width="1280" height="720" loading="lazy" decoding="async">
+            </figure>
+            <figure class="case-frame case-frame--image">
+              <img src="../assets/danzai-bench/jinghun-03-1280.webp" srcset="../assets/danzai-bench/jinghun-03-640.webp 640w, ../assets/danzai-bench/jinghun-03-1280.webp 1280w, ../assets/danzai-bench/jinghun-03-1920.webp 1920w" sizes="(max-width: 720px) calc(50vw - 12px), (max-width: 960px) calc(33vw - 16px), calc(20vw - 20px)" alt="蛋仔惊魂杯直播包装：赛事日历，海选赛、晋级赛与决赛赛程" width="1280" height="720" loading="lazy" decoding="async">
+            </figure>
+            <figure class="case-frame case-frame--image">
+              <img src="../assets/danzai-bench/jinghun-04-1280.webp" srcset="../assets/danzai-bench/jinghun-04-640.webp 640w, ../assets/danzai-bench/jinghun-04-1280.webp 1280w, ../assets/danzai-bench/jinghun-04-1920.webp 1920w" sizes="(max-width: 720px) calc(50vw - 12px), (max-width: 960px) calc(33vw - 16px), calc(20vw - 20px)" alt="蛋仔惊魂杯直播包装：游戏内比赛 UI，双方战队比分、选手镜头与对局信息" width="1280" height="720" loading="lazy" decoding="async">
+            </figure>
+            <figure class="case-frame case-frame--image">
+              <img src="../assets/danzai-bench/jinghun-05-1280.webp" srcset="../assets/danzai-bench/jinghun-05-640.webp 640w, ../assets/danzai-bench/jinghun-05-1280.webp 1280w, ../assets/danzai-bench/jinghun-05-1920.webp 1920w" sizes="(max-width: 720px) calc(50vw - 12px), (max-width: 960px) calc(33vw - 16px), calc(20vw - 20px)" alt="蛋仔惊魂杯直播包装：赛事规则双页，赛事说明与赛程日历" width="1280" height="720" loading="lazy" decoding="async">
+            </figure>
+            <figure class="case-frame case-frame--image">
+              <img src="../assets/danzai-bench/jinghun-06-1280.webp" srcset="../assets/danzai-bench/jinghun-06-640.webp 640w, ../assets/danzai-bench/jinghun-06-1280.webp 1280w, ../assets/danzai-bench/jinghun-06-1920.webp 1920w" sizes="(max-width: 720px) calc(50vw - 12px), (max-width: 960px) calc(33vw - 16px), calc(20vw - 20px)" alt="蛋仔惊魂杯直播包装：赛前数据对比，选手追捕数据雷达图" width="1280" height="720" loading="lazy" decoding="async">
+            </figure>
+            <figure class="case-frame case-frame--image">
+              <img src="../assets/danzai-bench/jinghun-07-1280.webp" srcset="../assets/danzai-bench/jinghun-07-640.webp 640w, ../assets/danzai-bench/jinghun-07-1280.webp 1280w, ../assets/danzai-bench/jinghun-07-1920.webp 1920w" sizes="(max-width: 720px) calc(50vw - 12px), (max-width: 960px) calc(33vw - 16px), calc(20vw - 20px)" alt="蛋仔惊魂杯直播包装：权益条合集，官方赛事合作伙伴与品牌权益" width="1280" height="720" loading="lazy" decoding="async">
+            </figure>
+            <figure class="case-frame case-frame--image">
+              <img src="../assets/danzai-bench/jinghun-08-1280.webp" srcset="../assets/danzai-bench/jinghun-08-640.webp 640w, ../assets/danzai-bench/jinghun-08-1280.webp 1280w, ../assets/danzai-bench/jinghun-08-1920.webp 1920w" sizes="(max-width: 720px) calc(50vw - 12px), (max-width: 960px) calc(33vw - 16px), calc(20vw - 20px)" alt="蛋仔惊魂杯直播包装：赛后数据面板，选手状态、数据与角色统计" width="1280" height="720" loading="lazy" decoding="async">
+            </figure>
+            <figure class="case-frame case-frame--image">
+              <img src="../assets/danzai-bench/jinghun-09-1280.webp" srcset="../assets/danzai-bench/jinghun-09-640.webp 640w, ../assets/danzai-bench/jinghun-09-1280.webp 1280w, ../assets/danzai-bench/jinghun-09-1920.webp 1920w" sizes="(max-width: 720px) calc(50vw - 12px), (max-width: 960px) calc(33vw - 16px), calc(20vw - 20px)" alt="蛋仔惊魂杯直播包装：线上赛段，晋级赛64进4、选手采访小窗与字幕条" width="1280" height="720" loading="lazy" decoding="async">
+            </figure>
+            <figure class="case-frame case-frame--image">
+              <img src="../assets/danzai-bench/jinghun-10-1280.webp" srcset="../assets/danzai-bench/jinghun-10-640.webp 640w, ../assets/danzai-bench/jinghun-10-1280.webp 1280w, ../assets/danzai-bench/jinghun-10-1920.webp 1920w" sizes="(max-width: 720px) calc(50vw - 12px), (max-width: 960px) calc(33vw - 16px), calc(20vw - 20px)" alt="蛋仔惊魂杯直播包装：对局 BP 条，双方战队禁用与选择栏" width="1280" height="720" loading="lazy" decoding="async">
+            </figure>
+          </div>
+        </div>
+
+        <div class="case-benchmark-group" role="group" aria-labelledby="case-benchmark-tiaozhan">
+          <div class="case-benchmark-heading">
+            <h3 class="case-benchmark-title" id="case-benchmark-tiaozhan"><span data-i18n-key="benchTiaoTitle">蛋仔挑战杯-包装标杆</span></h3>
+          </div>
+          <div class="case-benchmark-grid" data-benchmark-grid>
+            <figure class="case-frame case-frame--image">
+              <img src="../assets/danzai-bench/tiaozhan-01-1280.webp" srcset="../assets/danzai-bench/tiaozhan-01-640.webp 640w, ../assets/danzai-bench/tiaozhan-01-1280.webp 1280w, ../assets/danzai-bench/tiaozhan-01-1920.webp 1920w" sizes="(max-width: 720px) calc(50vw - 12px), (max-width: 960px) calc(33vw - 16px), calc(20vw - 20px)" alt="蛋仔挑战杯直播包装：粉色全屏倒计时，第二周淘汰赛30:00开场提示" width="1280" height="720" loading="lazy" decoding="async">
+            </figure>
+            <figure class="case-frame case-frame--image">
+              <img src="../assets/danzai-bench/tiaozhan-02-1280.webp" srcset="../assets/danzai-bench/tiaozhan-02-640.webp 640w, ../assets/danzai-bench/tiaozhan-02-1280.webp 1280w, ../assets/danzai-bench/tiaozhan-02-1920.webp 1920w" sizes="(max-width: 720px) calc(50vw - 12px), (max-width: 960px) calc(33vw - 16px), calc(20vw - 20px)" alt="蛋仔挑战杯直播包装：倒计时与 VCR，第二轮第2关关卡画面" width="1280" height="720" loading="lazy" decoding="async">
+            </figure>
+            <figure class="case-frame case-frame--image">
+              <img src="../assets/danzai-bench/tiaozhan-03-1280.webp" srcset="../assets/danzai-bench/tiaozhan-03-640.webp 640w, ../assets/danzai-bench/tiaozhan-03-1280.webp 1280w, ../assets/danzai-bench/tiaozhan-03-1920.webp 1920w" sizes="(max-width: 720px) calc(50vw - 12px), (max-width: 960px) calc(33vw - 16px), calc(20vw - 20px)" alt="蛋仔挑战杯直播包装：赛事日程时间轴，报名、海选、晋级、半决赛与决赛阶段" width="1280" height="720" loading="lazy" decoding="async">
+            </figure>
+            <figure class="case-frame case-frame--image">
+              <img src="../assets/danzai-bench/tiaozhan-04-1280.webp" srcset="../assets/danzai-bench/tiaozhan-04-640.webp 640w, ../assets/danzai-bench/tiaozhan-04-1280.webp 1280w, ../assets/danzai-bench/tiaozhan-04-1920.webp 1920w" sizes="(max-width: 720px) calc(50vw - 12px), (max-width: 960px) calc(33vw - 16px), calc(20vw - 20px)" alt="蛋仔挑战杯直播包装：个人赛奖金板，总奖金104,000元及名次分布" width="1280" height="720" loading="lazy" decoding="async">
+            </figure>
+            <figure class="case-frame case-frame--image">
+              <img src="../assets/danzai-bench/tiaozhan-05-1280.webp" srcset="../assets/danzai-bench/tiaozhan-05-640.webp 640w, ../assets/danzai-bench/tiaozhan-05-1280.webp 1280w, ../assets/danzai-bench/tiaozhan-05-1920.webp 1920w" sizes="(max-width: 720px) calc(50vw - 12px), (max-width: 960px) calc(33vw - 16px), calc(20vw - 20px)" alt="蛋仔挑战杯直播包装：权益条合集，选手、官方赛事与商业合作伙伴权益" width="1280" height="720" loading="lazy" decoding="async">
+            </figure>
+            <figure class="case-frame case-frame--image">
+              <img src="../assets/danzai-bench/tiaozhan-06-1280.webp" srcset="../assets/danzai-bench/tiaozhan-06-640.webp 640w, ../assets/danzai-bench/tiaozhan-06-1280.webp 1280w, ../assets/danzai-bench/tiaozhan-06-1920.webp 1920w" sizes="(max-width: 720px) calc(50vw - 12px), (max-width: 960px) calc(33vw - 16px), calc(20vw - 20px)" alt="蛋仔挑战杯直播包装：个人赛赛制介绍，海选赛至决赛阶段卡片" width="1280" height="720" loading="lazy" decoding="async">
+            </figure>
+            <figure class="case-frame case-frame--image">
+              <img src="../assets/danzai-bench/tiaozhan-07-1280.webp" srcset="../assets/danzai-bench/tiaozhan-07-640.webp 640w, ../assets/danzai-bench/tiaozhan-07-1280.webp 1280w, ../assets/danzai-bench/tiaozhan-07-1920.webp 1920w" sizes="(max-width: 720px) calc(50vw - 12px), (max-width: 960px) calc(33vw - 16px), calc(20vw - 20px)" alt="蛋仔挑战杯直播包装：个人赛获胜规则，夺冠积分与角色互动视觉" width="1280" height="720" loading="lazy" decoding="async">
+            </figure>
+            <figure class="case-frame case-frame--image">
+              <img src="../assets/danzai-bench/tiaozhan-08-1280.webp" srcset="../assets/danzai-bench/tiaozhan-08-640.webp 640w, ../assets/danzai-bench/tiaozhan-08-1280.webp 1280w, ../assets/danzai-bench/tiaozhan-08-1920.webp 1920w" sizes="(max-width: 720px) calc(50vw - 12px), (max-width: 960px) calc(33vw - 16px), calc(20vw - 20px)" alt="蛋仔挑战杯直播包装：积分规则，BO10阶段式淘汰制与赛段积分说明" width="1280" height="720" loading="lazy" decoding="async">
+            </figure>
+            <figure class="case-frame case-frame--image">
+              <img src="../assets/danzai-bench/tiaozhan-09-1280.webp" srcset="../assets/danzai-bench/tiaozhan-09-640.webp 640w, ../assets/danzai-bench/tiaozhan-09-1280.webp 1280w, ../assets/danzai-bench/tiaozhan-09-1920.webp 1920w" sizes="(max-width: 720px) calc(50vw - 12px), (max-width: 960px) calc(33vw - 16px), calc(20vw - 20px)" alt="蛋仔挑战杯直播包装：专项击杀榜，选手击杀数据排名" width="1280" height="720" loading="lazy" decoding="async">
+            </figure>
+            <figure class="case-frame case-frame--image">
+              <img src="../assets/danzai-bench/tiaozhan-10-1280.webp" srcset="../assets/danzai-bench/tiaozhan-10-640.webp 640w, ../assets/danzai-bench/tiaozhan-10-1280.webp 1280w, ../assets/danzai-bench/tiaozhan-10-1920.webp 1920w" sizes="(max-width: 720px) calc(50vw - 12px), (max-width: 960px) calc(33vw - 16px), calc(20vw - 20px)" alt="蛋仔挑战杯直播包装：线上采访双人开框，选手镜头与字幕条" width="1280" height="720" loading="lazy" decoding="async">
+            </figure>
+          </div>
+        </div>
+      </section>
+
+
       <section class="case-review" id="case-review" aria-labelledby="case-review-title">
         <h2 class="case-review-title" id="case-review-title" data-i18n-key="revTitle">从玩家活动到休闲电竞破圈</h2>
         <p class="case-review-subtitle" data-i18n-key="revSubtitle">个人思考与复盘</p>
@@ -1694,6 +1858,9 @@
           soundOff: "静音",
           playAll: "一键播放",
           mirindaAlt: "美年达主宣转场动效静帧：橙色果肉切片上，蛋仔角色手持美年达饮品",
+          benchChongTitle: "蛋仔冲冲冲-包装标杆",
+          benchJingTitle: "蛋仔惊魂杯-包装标杆",
+          benchTiaoTitle: "蛋仔挑战杯-包装标杆",
           kvAlt: "第三届《蛋仔派对》全国总决赛主 KV：金色奖杯、成都城市沙盘与蛋仔角色群像",
           titleAlt: "全国总决赛",
           logoAlt: "蛋仔派对",
@@ -1792,6 +1959,9 @@
           soundOff: "Mute",
           playAll: "Play all",
           mirindaAlt: "Mirinda brand promo still: the Eggy character holding a Mirinda can on a slice of orange",
+          benchChongTitle: "Eggy Rush - Packaging Benchmarks",
+          benchJingTitle: "Eggy Thrill Cup - Packaging Benchmarks",
+          benchTiaoTitle: "Eggy Challenge Cup - Packaging Benchmarks",
           kvAlt: "Eggy Party National Finals key visual: gold trophy, Chengdu city diorama and the Eggy cast",
           titleAlt: "National Finals",
           logoAlt: "Eggy Party",
